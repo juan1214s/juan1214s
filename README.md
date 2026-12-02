@@ -69,8 +69,8 @@ AWS: Lambda · ECS · ECR · SQS · CloudWatch · IAM · Secrets Manager · Para
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| [Gestor de tareas](https://github.com/USUARIO/REPO) | App full stack con autenticación y protección de rutas | MongoDB, Express, React, Node.js |
-| [API de contactos](https://github.com/USUARIO/REPO) | API REST para gestionar contactos | Node.js, MongoDB |
+| [El Secreto](https://secret-page-frontend.vercel.app/) | App full stack con autenticación y protección de rutas y ademas cuenta con el admin| PostgresSQL, Express, Angular, Nest.js |
+| [Oprocess](https://oprocesss.com/) | Consultoría de procesos, calidad y automatización |
 | [Portafolio](https://jsanchezportafolio.netlify.app) | Sitio responsivo con mis proyectos | React, Netlify |
 
 ---
@@ -78,5 +78,5 @@ AWS: Lambda · ECS · ECR · SQS · CloudWatch · IAM · Secrets Manager · Para
 ### 📬 Conectemos
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=netlify&logoColor=white)](https://jsanchezportafolio.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-manuel-sanchez-9b2414216/O)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alzatejuan1980@gmail.com)
