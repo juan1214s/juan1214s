@@ -69,10 +69,10 @@ AWS: Lambda · ECS · ECR · SQS · CloudWatch · IAM · Secrets Manager · Para
 
 | Proyecto | Descripción | Tecnologías |
 |---|---|---|
-| [El Secreto](https://secret-page-frontend.vercel.app/) | App full stack con autenticación y protección de rutas y ademas cuenta con el admin| PostgresSQL, Express, Angular, Nest.js |
-| [Oprocess](https://oprocesss.com/) | Consultoría de procesos, calidad y automatización |
+| [El Secreto](https://secret-page-frontend.vercel.app/) | App full stack con autenticación, protección de rutas y panel de administración. | Angular, NestJS, PostgreSQL |
+| [Oprocess](https://oprocesss.com/) | Sitio web para una consultora de procesos, calidad y automatización | Angular, Tailwind |
+| [Mecánicos a Domicilio](https://mecanicoasdomiciliomedellin.com/) | Sitio web para un servicio de mecánica a domicilio en Medellín | React, Tailwind |
 | [Portafolio](https://jsanchezportafolio.netlify.app) | Sitio responsivo con mis proyectos | React, Netlify |
-
 ---
 
 ### 📬 Conectemos
