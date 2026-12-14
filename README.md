@@ -72,7 +72,7 @@ AWS: Lambda · ECS · ECR · SQS · CloudWatch · IAM · Secrets Manager · Para
 | [El Secreto](https://secret-page-frontend.vercel.app/) | App full stack con autenticación, protección de rutas y panel de administración. | Angular, NestJS, PostgreSQL |
 | [Oprocess](https://oprocesss.com/) | Sitio web para una consultora de procesos, calidad y automatización | Angular, Tailwind |
 | [Mecánicos a Domicilio](https://mecanicoasdomiciliomedellin.com/) | Sitio web para un servicio de mecánica a domicilio en Medellín | React, Tailwind |
-| [CRM-JMS](https://github.com/juan1214s/CRM-multiempresa) | C#, postgreSQL, AWS, Terraform, CI/CD 
+| [CRM-JMS](https://github.com/juan1214s/CRM-multiempresa) | Es un crm pensado para almacenar y consultar la informaciónde manera facil y rapida, tambien para enviar eventos segun la configuración via webhooks | C#, postgreSQL, AWS, Terraform, CI/CD 
 ---
 
 ### 📬 Conectemos
